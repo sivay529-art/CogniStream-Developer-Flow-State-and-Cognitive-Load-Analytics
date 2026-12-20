@@ -1,0 +1,1027 @@
+task_id,developer_id,task_date,task_type,complexity,estimated_minutes,actual_minutes,completion_status
+T00001,D001,2026-12-14,Refactoring,Medium,120,86,In Progress
+T00002,D002,2026-12-14,Testing,Medium,120,120,Completed
+T00003,D002,2026-12-14,Bug Fix,Low,45,52,Completed
+T00004,D002,2026-12-14,Feature Development,Medium,120,69,Completed
+T00005,D002,2026-12-14,Feature Development,Low,45,33,Completed
+T00006,D003,2026-12-14,Bug Fix,High,240,208,In Progress
+T00007,D003,2026-12-14,Bug Fix,Medium,120,168,Completed
+T00008,D003,2026-12-14,Testing,Low,45,47,Completed
+T00009,D004,2026-12-14,Code Review,Medium,120,90,Pending
+T00010,D004,2026-12-14,Code Review,Medium,120,95,Completed
+T00011,D005,2026-12-14,Code Review,Low,45,36,Completed
+T00012,D005,2026-12-14,Feature Development,High,240,185,In Progress
+T00013,D005,2026-12-14,Refactoring,High,240,230,Completed
+T00014,D005,2026-12-14,Feature Development,High,240,212,Completed
+T00015,D006,2026-12-14,Testing,Low,45,29,Pending
+T00016,D006,2026-12-14,Testing,Low,45,42,In Progress
+T00017,D006,2026-12-14,Bug Fix,Medium,120,162,In Progress
+T00018,D007,2026-12-14,Refactoring,Medium,120,120,In Progress
+T00019,D007,2026-12-14,Refactoring,Low,45,39,Pending
+T00020,D007,2026-12-14,Feature Development,Medium,120,160,Completed
+T00021,D007,2026-12-14,Code Review,Low,45,42,Pending
+T00022,D008,2026-12-14,Testing,High,240,152,In Progress
+T00023,D008,2026-12-14,Testing,Low,45,36,Completed
+T00024,D008,2026-12-14,Testing,High,240,230,Completed
+T00025,D009,2026-12-14,Bug Fix,Medium,120,171,Completed
+T00026,D009,2026-12-14,Code Review,Medium,120,143,Completed
+T00027,D009,2026-12-14,Bug Fix,Low,45,29,Completed
+T00028,D009,2026-12-14,Refactoring,Low,45,47,Completed
+T00029,D010,2026-12-14,Feature Development,Medium,120,155,Completed
+T00030,D011,2026-12-14,Code Review,Medium,120,73,Completed
+T00031,D011,2026-12-14,Bug Fix,Medium,120,118,Completed
+T00032,D012,2026-12-14,Bug Fix,Medium,120,99,Completed
+T00033,D012,2026-12-14,Testing,Low,45,42,Completed
+T00034,D012,2026-12-14,Code Review,Medium,120,174,Completed
+T00035,D012,2026-12-14,Bug Fix,High,240,169,Completed
+T00036,D013,2026-12-14,Bug Fix,Low,45,54,Completed
+T00037,D013,2026-12-14,Testing,High,240,304,Completed
+T00038,D013,2026-12-14,Refactoring,High,240,188,Completed
+T00039,D013,2026-12-14,Bug Fix,Medium,120,131,Completed
+T00040,D014,2026-12-14,Bug Fix,Medium,120,123,Completed
+T00041,D015,2026-12-14,Refactoring,Low,45,52,In Progress
+T00042,D016,2026-12-14,Testing,High,240,99,Completed
+T00043,D016,2026-12-14,Bug Fix,Low,45,41,In Progress
+T00044,D016,2026-12-14,Testing,Medium,120,117,In Progress
+T00045,D016,2026-12-14,Code Review,Low,45,60,Completed
+T00046,D017,2026-12-14,Code Review,Low,45,32,Completed
+T00047,D018,2026-12-14,Refactoring,Medium,120,94,Completed
+T00048,D018,2026-12-14,Feature Development,Medium,120,106,Completed
+T00049,D018,2026-12-14,Bug Fix,Medium,120,153,Completed
+T00050,D019,2026-12-14,Bug Fix,Low,45,49,In Progress
+T00051,D020,2026-12-14,Testing,Medium,120,98,Completed
+T00052,D020,2026-12-14,Bug Fix,Medium,120,192,Pending
+T00053,D020,2026-12-14,Bug Fix,High,240,267,Completed
+T00054,D020,2026-12-14,Testing,Medium,120,117,Completed
+T00055,D021,2026-12-14,Bug Fix,High,240,146,Completed
+T00056,D021,2026-12-14,Testing,Low,45,57,Completed
+T00057,D022,2026-12-14,Refactoring,Low,45,52,Completed
+T00058,D022,2026-12-14,Feature Development,High,240,257,Completed
+T00059,D022,2026-12-14,Feature Development,High,240,221,Completed
+T00060,D022,2026-12-14,Code Review,High,240,186,Completed
+T00061,D023,2026-12-14,Refactoring,Medium,120,76,Completed
+T00062,D023,2026-12-14,Code Review,Low,45,34,Completed
+T00063,D023,2026-12-14,Testing,High,240,314,Completed
+T00064,D024,2026-12-14,Refactoring,Low,45,39,In Progress
+T00065,D025,2026-12-14,Bug Fix,Medium,120,133,Completed
+T00066,D025,2026-12-14,Feature Development,High,240,282,In Progress
+T00067,D026,2026-12-14,Code Review,Medium,120,47,Completed
+T00068,D026,2026-12-14,Feature Development,High,240,123,Completed
+T00069,D026,2026-12-14,Refactoring,Medium,120,114,Completed
+T00070,D026,2026-12-14,Bug Fix,Low,45,28,Completed
+T00071,D027,2026-12-14,Feature Development,Low,45,48,Completed
+T00072,D027,2026-12-14,Code Review,Medium,120,110,Completed
+T00073,D028,2026-12-14,Feature Development,Medium,120,80,Completed
+T00074,D028,2026-12-14,Feature Development,Low,45,49,In Progress
+T00075,D028,2026-12-14,Testing,Medium,120,114,In Progress
+T00076,D029,2026-12-14,Refactoring,Low,45,18,Completed
+T00077,D029,2026-12-14,Testing,Low,45,42,Completed
+T00078,D029,2026-12-14,Feature Development,Low,45,44,Completed
+T00079,D029,2026-12-14,Refactoring,Low,45,34,Completed
+T00080,D030,2026-12-14,Code Review,Medium,120,140,Completed
+T00081,D030,2026-12-14,Testing,High,240,307,Completed
+T00082,D030,2026-12-14,Feature Development,Low,45,34,Completed
+T00083,D001,2026-12-15,Bug Fix,Low,45,56,Completed
+T00084,D001,2026-12-15,Code Review,Medium,120,64,Completed
+T00085,D001,2026-12-15,Bug Fix,High,240,270,Completed
+T00086,D001,2026-12-15,Feature Development,High,240,240,In Progress
+T00087,D002,2026-12-15,Refactoring,Medium,120,171,Completed
+T00088,D003,2026-12-15,Code Review,High,240,240,Completed
+T00089,D004,2026-12-15,Refactoring,Low,45,56,Completed
+T00090,D004,2026-12-15,Refactoring,Low,45,32,Completed
+T00091,D004,2026-12-15,Testing,Medium,120,158,Completed
+T00092,D004,2026-12-15,Code Review,High,240,220,Pending
+T00093,D005,2026-12-15,Refactoring,Medium,120,128,Completed
+T00094,D005,2026-12-15,Refactoring,High,240,326,Completed
+T00095,D005,2026-12-15,Refactoring,High,240,113,Completed
+T00096,D005,2026-12-15,Code Review,Medium,120,120,In Progress
+T00097,D006,2026-12-15,Code Review,Medium,120,109,Completed
+T00098,D006,2026-12-15,Code Review,Low,45,48,Completed
+T00099,D006,2026-12-15,Bug Fix,Low,45,49,Completed
+T00100,D007,2026-12-15,Feature Development,Medium,120,61,Completed
+T00101,D007,2026-12-15,Feature Development,Low,45,44,In Progress
+T00102,D007,2026-12-15,Feature Development,High,240,173,Pending
+T00103,D007,2026-12-15,Refactoring,Low,45,59,Completed
+T00104,D008,2026-12-15,Testing,High,240,202,Completed
+T00105,D009,2026-12-15,Code Review,Medium,120,163,In Progress
+T00106,D010,2026-12-15,Feature Development,Medium,120,114,Completed
+T00107,D010,2026-12-15,Code Review,Medium,120,120,Completed
+T00108,D010,2026-12-15,Bug Fix,High,240,338,Completed
+T00109,D010,2026-12-15,Bug Fix,Medium,120,117,Completed
+T00110,D011,2026-12-15,Code Review,Low,45,49,Pending
+T00111,D011,2026-12-15,Refactoring,Medium,120,133,Completed
+T00112,D011,2026-12-15,Refactoring,Medium,120,161,Completed
+T00113,D012,2026-12-15,Feature Development,Low,45,45,Completed
+T00114,D012,2026-12-15,Bug Fix,Low,45,47,Completed
+T00115,D013,2026-12-15,Testing,High,240,211,Completed
+T00116,D013,2026-12-15,Testing,Medium,120,173,Pending
+T00117,D013,2026-12-15,Testing,Medium,120,143,Completed
+T00118,D014,2026-12-15,Feature Development,Low,45,26,In Progress
+T00119,D014,2026-12-15,Refactoring,Low,45,45,Completed
+T00120,D014,2026-12-15,Feature Development,Low,45,48,Completed
+T00121,D014,2026-12-15,Code Review,High,240,276,Completed
+T00122,D015,2026-12-15,Feature Development,Medium,120,149,In Progress
+T00123,D016,2026-12-15,Code Review,Medium,120,124,Completed
+T00124,D017,2026-12-15,Testing,High,240,228,Completed
+T00125,D017,2026-12-15,Feature Development,Low,45,27,Completed
+T00126,D018,2026-12-15,Bug Fix,Medium,120,120,Completed
+T00127,D018,2026-12-15,Bug Fix,Medium,120,100,Completed
+T00128,D018,2026-12-15,Refactoring,Medium,120,134,Completed
+T00129,D019,2026-12-15,Refactoring,High,240,290,Completed
+T00130,D019,2026-12-15,Feature Development,Medium,120,85,In Progress
+T00131,D019,2026-12-15,Refactoring,Low,45,57,In Progress
+T00132,D020,2026-12-15,Code Review,High,240,224,In Progress
+T00133,D021,2026-12-15,Feature Development,Low,45,52,In Progress
+T00134,D021,2026-12-15,Bug Fix,Low,45,56,Completed
+T00135,D022,2026-12-15,Feature Development,Medium,120,94,Completed
+T00136,D022,2026-12-15,Code Review,High,240,215,Completed
+T00137,D022,2026-12-15,Bug Fix,Medium,120,116,Completed
+T00138,D022,2026-12-15,Feature Development,Medium,120,71,In Progress
+T00139,D023,2026-12-15,Code Review,Medium,120,142,Pending
+T00140,D024,2026-12-15,Feature Development,Medium,120,116,Completed
+T00141,D024,2026-12-15,Feature Development,High,240,197,Completed
+T00142,D025,2026-12-15,Bug Fix,Medium,120,159,Completed
+T00143,D026,2026-12-15,Refactoring,Medium,120,51,Completed
+T00144,D026,2026-12-15,Code Review,Medium,120,96,Completed
+T00145,D026,2026-12-15,Bug Fix,Medium,120,166,Completed
+T00146,D026,2026-12-15,Testing,High,240,341,Completed
+T00147,D027,2026-12-15,Bug Fix,Medium,120,143,Completed
+T00148,D027,2026-12-15,Feature Development,Low,45,56,Completed
+T00149,D027,2026-12-15,Testing,Medium,120,106,Completed
+T00150,D028,2026-12-15,Refactoring,Medium,120,127,Completed
+T00151,D028,2026-12-15,Feature Development,High,240,289,Completed
+T00152,D029,2026-12-15,Code Review,High,240,87,Completed
+T00153,D029,2026-12-15,Testing,High,240,224,Completed
+T00154,D029,2026-12-15,Refactoring,Medium,120,36,Completed
+T00155,D029,2026-12-15,Feature Development,Medium,120,144,Completed
+T00156,D030,2026-12-15,Bug Fix,Medium,120,146,Completed
+T00157,D001,2026-12-16,Bug Fix,Medium,120,116,Completed
+T00158,D001,2026-12-16,Refactoring,Low,45,30,Pending
+T00159,D001,2026-12-16,Bug Fix,Low,45,50,In Progress
+T00160,D002,2026-12-16,Refactoring,High,240,261,Completed
+T00161,D002,2026-12-16,Feature Development,Medium,120,128,Completed
+T00162,D002,2026-12-16,Refactoring,Medium,120,110,Completed
+T00163,D003,2026-12-16,Code Review,High,240,310,Pending
+T00164,D003,2026-12-16,Bug Fix,Low,45,39,Completed
+T00165,D004,2026-12-16,Bug Fix,Low,45,47,Completed
+T00166,D004,2026-12-16,Testing,Medium,120,139,Completed
+T00167,D004,2026-12-16,Refactoring,Low,45,34,Pending
+T00168,D005,2026-12-16,Testing,Low,45,62,Pending
+T00169,D005,2026-12-16,Refactoring,High,240,220,Completed
+T00170,D005,2026-12-16,Refactoring,Medium,120,164,In Progress
+T00171,D006,2026-12-16,Testing,Low,45,44,Completed
+T00172,D006,2026-12-16,Code Review,Medium,120,115,In Progress
+T00173,D006,2026-12-16,Bug Fix,High,240,342,Completed
+T00174,D007,2026-12-16,Code Review,High,240,282,In Progress
+T00175,D007,2026-12-16,Feature Development,Medium,120,101,In Progress
+T00176,D008,2026-12-16,Code Review,Medium,120,69,Completed
+T00177,D009,2026-12-16,Refactoring,Medium,120,85,Completed
+T00178,D009,2026-12-16,Bug Fix,Low,45,26,In Progress
+T00179,D010,2026-12-16,Refactoring,Low,45,46,Pending
+T00180,D011,2026-12-16,Feature Development,Low,45,56,Completed
+T00181,D011,2026-12-16,Refactoring,Low,45,43,Completed
+T00182,D011,2026-12-16,Feature Development,High,240,232,Completed
+T00183,D011,2026-12-16,Testing,Medium,120,90,Completed
+T00184,D012,2026-12-16,Feature Development,Medium,120,125,Completed
+T00185,D013,2026-12-16,Testing,Medium,120,137,Completed
+T00186,D013,2026-12-16,Testing,High,240,251,Completed
+T00187,D013,2026-12-16,Code Review,High,240,335,In Progress
+T00188,D013,2026-12-16,Bug Fix,High,240,190,Completed
+T00189,D014,2026-12-16,Code Review,Medium,120,47,In Progress
+T00190,D015,2026-12-16,Feature Development,Medium,120,155,Completed
+T00191,D015,2026-12-16,Bug Fix,Low,45,45,Completed
+T00192,D016,2026-12-16,Code Review,High,240,231,Completed
+T00193,D016,2026-12-16,Refactoring,Low,45,43,In Progress
+T00194,D017,2026-12-16,Bug Fix,Medium,120,177,Completed
+T00195,D017,2026-12-16,Code Review,Medium,120,115,Completed
+T00196,D017,2026-12-16,Bug Fix,High,240,278,Completed
+T00197,D018,2026-12-16,Testing,Low,45,34,Completed
+T00198,D018,2026-12-16,Code Review,High,240,234,Completed
+T00199,D018,2026-12-16,Code Review,Medium,120,76,Completed
+T00200,D018,2026-12-16,Code Review,Medium,120,114,Completed
+T00201,D019,2026-12-16,Feature Development,Medium,120,188,Completed
+T00202,D020,2026-12-16,Code Review,Low,45,34,Completed
+T00203,D021,2026-12-16,Refactoring,Medium,120,86,Completed
+T00204,D021,2026-12-16,Testing,Medium,120,122,Completed
+T00205,D021,2026-12-16,Code Review,High,240,312,Completed
+T00206,D022,2026-12-16,Code Review,Low,45,40,Pending
+T00207,D022,2026-12-16,Testing,Medium,120,107,Completed
+T00208,D022,2026-12-16,Refactoring,High,240,268,Completed
+T00209,D023,2026-12-16,Feature Development,High,240,313,Pending
+T00210,D023,2026-12-16,Code Review,High,240,291,Completed
+T00211,D023,2026-12-16,Code Review,High,240,226,Pending
+T00212,D024,2026-12-16,Bug Fix,High,240,117,Completed
+T00213,D024,2026-12-16,Refactoring,High,240,216,Completed
+T00214,D025,2026-12-16,Feature Development,Medium,120,87,Completed
+T00215,D026,2026-12-16,Refactoring,Medium,120,88,Completed
+T00216,D026,2026-12-16,Code Review,Medium,120,162,Completed
+T00217,D026,2026-12-16,Code Review,Low,45,60,Completed
+T00218,D027,2026-12-16,Feature Development,Low,45,27,Completed
+T00219,D027,2026-12-16,Code Review,Medium,120,87,Completed
+T00220,D027,2026-12-16,Refactoring,Low,45,43,Pending
+T00221,D028,2026-12-16,Testing,High,240,236,Completed
+T00222,D028,2026-12-16,Bug Fix,Medium,120,89,Pending
+T00223,D028,2026-12-16,Feature Development,Low,45,40,Completed
+T00224,D029,2026-12-16,Testing,High,240,131,Completed
+T00225,D030,2026-12-16,Feature Development,High,240,204,Completed
+T00226,D030,2026-12-16,Refactoring,Medium,120,112,Completed
+T00227,D001,2026-12-17,Code Review,Medium,120,63,Completed
+T00228,D001,2026-12-17,Bug Fix,Low,45,46,Completed
+T00229,D001,2026-12-17,Feature Development,High,240,224,Completed
+T00230,D002,2026-12-17,Testing,Medium,120,186,Pending
+T00231,D002,2026-12-17,Code Review,Low,45,49,Completed
+T00232,D002,2026-12-17,Bug Fix,Medium,120,117,Pending
+T00233,D002,2026-12-17,Bug Fix,Medium,120,138,In Progress
+T00234,D003,2026-12-17,Refactoring,Medium,120,123,Pending
+T00235,D003,2026-12-17,Code Review,High,240,273,Completed
+T00236,D003,2026-12-17,Refactoring,High,240,211,Completed
+T00237,D003,2026-12-17,Refactoring,Low,45,40,Completed
+T00238,D004,2026-12-17,Testing,Low,45,32,Pending
+T00239,D004,2026-12-17,Bug Fix,Medium,120,205,Completed
+T00240,D004,2026-12-17,Refactoring,Medium,120,137,Completed
+T00241,D005,2026-12-17,Testing,Low,45,29,Completed
+T00242,D005,2026-12-17,Feature Development,Low,45,38,Completed
+T00243,D005,2026-12-17,Refactoring,Low,45,45,Completed
+T00244,D005,2026-12-17,Feature Development,Medium,120,131,Completed
+T00245,D006,2026-12-17,Refactoring,Medium,120,65,Pending
+T00246,D006,2026-12-17,Feature Development,High,240,137,In Progress
+T00247,D006,2026-12-17,Testing,Low,45,39,In Progress
+T00248,D007,2026-12-17,Code Review,Medium,120,119,Completed
+T00249,D007,2026-12-17,Code Review,Low,45,39,Completed
+T00250,D007,2026-12-17,Code Review,High,240,380,Completed
+T00251,D008,2026-12-17,Testing,Low,45,47,Pending
+T00252,D009,2026-12-17,Feature Development,Medium,120,111,Completed
+T00253,D009,2026-12-17,Bug Fix,High,240,268,Completed
+T00254,D010,2026-12-17,Testing,High,240,211,Completed
+T00255,D010,2026-12-17,Refactoring,Medium,120,141,Completed
+T00256,D010,2026-12-17,Bug Fix,Medium,120,125,Completed
+T00257,D010,2026-12-17,Feature Development,Low,45,45,Completed
+T00258,D011,2026-12-17,Code Review,Medium,120,158,Pending
+T00259,D011,2026-12-17,Testing,Low,45,45,Completed
+T00260,D011,2026-12-17,Testing,Medium,120,75,In Progress
+T00261,D012,2026-12-17,Feature Development,Medium,120,88,Completed
+T00262,D012,2026-12-17,Feature Development,High,240,185,In Progress
+T00263,D012,2026-12-17,Feature Development,High,240,156,Completed
+T00264,D012,2026-12-17,Bug Fix,Medium,120,101,Completed
+T00265,D013,2026-12-17,Testing,Medium,120,84,Completed
+T00266,D013,2026-12-17,Code Review,Medium,120,136,Completed
+T00267,D014,2026-12-17,Feature Development,Medium,120,123,Completed
+T00268,D015,2026-12-17,Code Review,Medium,120,188,In Progress
+T00269,D015,2026-12-17,Testing,Medium,120,133,Completed
+T00270,D015,2026-12-17,Bug Fix,Medium,120,154,Completed
+T00271,D016,2026-12-17,Testing,Medium,120,158,Completed
+T00272,D016,2026-12-17,Feature Development,Low,45,48,In Progress
+T00273,D017,2026-12-17,Bug Fix,High,240,250,Completed
+T00274,D018,2026-12-17,Refactoring,Low,45,34,Completed
+T00275,D018,2026-12-17,Feature Development,Low,45,53,Completed
+T00276,D019,2026-12-17,Refactoring,Medium,120,153,Completed
+T00277,D019,2026-12-17,Code Review,Low,45,32,Pending
+T00278,D019,2026-12-17,Bug Fix,Low,45,62,In Progress
+T00279,D020,2026-12-17,Code Review,Medium,120,61,In Progress
+T00280,D020,2026-12-17,Bug Fix,Low,45,35,Completed
+T00281,D020,2026-12-17,Refactoring,Medium,120,114,Completed
+T00282,D021,2026-12-17,Feature Development,Medium,120,160,In Progress
+T00283,D022,2026-12-17,Bug Fix,Low,45,38,Completed
+T00284,D022,2026-12-17,Feature Development,Medium,120,74,Completed
+T00285,D022,2026-12-17,Feature Development,High,240,225,Completed
+T00286,D022,2026-12-17,Refactoring,High,240,139,Completed
+T00287,D023,2026-12-17,Refactoring,Medium,120,101,Completed
+T00288,D023,2026-12-17,Bug Fix,Low,45,30,Completed
+T00289,D023,2026-12-17,Refactoring,Low,45,37,Completed
+T00290,D024,2026-12-17,Testing,Low,45,35,Pending
+T00291,D024,2026-12-17,Refactoring,High,240,233,Completed
+T00292,D024,2026-12-17,Code Review,Medium,120,161,Completed
+T00293,D025,2026-12-17,Testing,Medium,120,156,Completed
+T00294,D025,2026-12-17,Testing,Medium,120,147,Completed
+T00295,D026,2026-12-17,Refactoring,Low,45,44,Completed
+T00296,D026,2026-12-17,Feature Development,Medium,120,103,Completed
+T00297,D027,2026-12-17,Code Review,High,240,220,Completed
+T00298,D027,2026-12-17,Code Review,High,240,221,Completed
+T00299,D027,2026-12-17,Bug Fix,Medium,120,134,Completed
+T00300,D027,2026-12-17,Feature Development,High,240,114,In Progress
+T00301,D028,2026-12-17,Feature Development,High,240,252,Completed
+T00302,D028,2026-12-17,Testing,Medium,120,134,Completed
+T00303,D029,2026-12-17,Code Review,High,240,244,Completed
+T00304,D029,2026-12-17,Bug Fix,Medium,120,138,In Progress
+T00305,D029,2026-12-17,Refactoring,High,240,282,Completed
+T00306,D029,2026-12-17,Feature Development,Medium,120,157,Completed
+T00307,D030,2026-12-17,Feature Development,High,240,160,Completed
+T00308,D030,2026-12-17,Code Review,Medium,120,108,Completed
+T00309,D030,2026-12-17,Bug Fix,Medium,120,119,Completed
+T00310,D030,2026-12-17,Code Review,High,240,198,In Progress
+T00311,D001,2026-12-18,Feature Development,Medium,120,118,Pending
+T00312,D002,2026-12-18,Code Review,High,240,209,Completed
+T00313,D002,2026-12-18,Testing,High,240,126,Completed
+T00314,D003,2026-12-18,Code Review,High,240,216,Completed
+T00315,D003,2026-12-18,Refactoring,Low,45,52,Completed
+T00316,D003,2026-12-18,Testing,Medium,120,134,Completed
+T00317,D004,2026-12-18,Code Review,High,240,297,In Progress
+T00318,D004,2026-12-18,Testing,Medium,120,94,Completed
+T00319,D004,2026-12-18,Code Review,Low,45,54,Completed
+T00320,D004,2026-12-18,Refactoring,Medium,120,132,Completed
+T00321,D005,2026-12-18,Feature Development,Low,45,32,Completed
+T00322,D006,2026-12-18,Testing,High,240,323,Pending
+T00323,D006,2026-12-18,Feature Development,Low,45,35,Completed
+T00324,D006,2026-12-18,Feature Development,Medium,120,151,In Progress
+T00325,D007,2026-12-18,Bug Fix,Medium,120,152,Completed
+T00326,D007,2026-12-18,Testing,Medium,120,129,Pending
+T00327,D008,2026-12-18,Feature Development,Medium,120,106,Completed
+T00328,D008,2026-12-18,Code Review,Medium,120,100,Completed
+T00329,D009,2026-12-18,Refactoring,Medium,120,96,In Progress
+T00330,D009,2026-12-18,Refactoring,Medium,120,140,Completed
+T00331,D010,2026-12-18,Feature Development,Low,45,40,Completed
+T00332,D010,2026-12-18,Bug Fix,Medium,120,120,Completed
+T00333,D011,2026-12-18,Bug Fix,Low,45,66,Pending
+T00334,D011,2026-12-18,Feature Development,Medium,120,92,Pending
+T00335,D011,2026-12-18,Refactoring,Low,45,50,Completed
+T00336,D012,2026-12-18,Feature Development,High,240,190,Completed
+T00337,D012,2026-12-18,Bug Fix,High,240,247,Completed
+T00338,D012,2026-12-18,Testing,Low,45,52,Completed
+T00339,D012,2026-12-18,Code Review,Medium,120,87,Completed
+T00340,D013,2026-12-18,Refactoring,High,240,239,Pending
+T00341,D013,2026-12-18,Bug Fix,High,240,216,Completed
+T00342,D014,2026-12-18,Feature Development,Low,45,40,Completed
+T00343,D014,2026-12-18,Bug Fix,High,240,168,Completed
+T00344,D014,2026-12-18,Testing,Medium,120,176,Completed
+T00345,D015,2026-12-18,Feature Development,Medium,120,79,Completed
+T00346,D016,2026-12-18,Feature Development,Low,45,45,Completed
+T00347,D016,2026-12-18,Feature Development,High,240,336,In Progress
+T00348,D016,2026-12-18,Feature Development,Low,45,58,Completed
+T00349,D017,2026-12-18,Feature Development,High,240,238,Completed
+T00350,D017,2026-12-18,Feature Development,High,240,241,Completed
+T00351,D018,2026-12-18,Feature Development,High,240,192,Completed
+T00352,D018,2026-12-18,Testing,High,240,234,Completed
+T00353,D018,2026-12-18,Testing,Low,45,47,Completed
+T00354,D018,2026-12-18,Testing,Medium,120,126,Completed
+T00355,D019,2026-12-18,Code Review,Low,45,54,In Progress
+T00356,D019,2026-12-18,Code Review,Low,45,52,Pending
+T00357,D019,2026-12-18,Testing,High,240,212,Pending
+T00358,D019,2026-12-18,Feature Development,Medium,120,111,Completed
+T00359,D020,2026-12-18,Refactoring,Medium,120,97,Completed
+T00360,D020,2026-12-18,Refactoring,Medium,120,103,Completed
+T00361,D021,2026-12-18,Testing,Medium,120,108,Completed
+T00362,D022,2026-12-18,Bug Fix,Medium,120,194,In Progress
+T00363,D022,2026-12-18,Bug Fix,Low,45,45,In Progress
+T00364,D022,2026-12-18,Feature Development,Low,45,35,Pending
+T00365,D023,2026-12-18,Testing,Low,45,53,Pending
+T00366,D024,2026-12-18,Testing,High,240,208,Completed
+T00367,D025,2026-12-18,Bug Fix,Low,45,63,Completed
+T00368,D025,2026-12-18,Feature Development,High,240,284,Completed
+T00369,D025,2026-12-18,Bug Fix,Low,45,30,Completed
+T00370,D025,2026-12-18,Code Review,Medium,120,140,Completed
+T00371,D026,2026-12-18,Refactoring,High,240,228,Completed
+T00372,D026,2026-12-18,Testing,Medium,120,127,Completed
+T00373,D026,2026-12-18,Bug Fix,Medium,120,145,Completed
+T00374,D027,2026-12-18,Testing,Low,45,37,Completed
+T00375,D027,2026-12-18,Refactoring,Medium,120,92,Pending
+T00376,D027,2026-12-18,Feature Development,Low,45,52,Completed
+T00377,D027,2026-12-18,Refactoring,High,240,134,Completed
+T00378,D028,2026-12-18,Feature Development,Low,45,45,Completed
+T00379,D028,2026-12-18,Feature Development,High,240,303,Completed
+T00380,D028,2026-12-18,Code Review,Medium,120,107,Completed
+T00381,D028,2026-12-18,Bug Fix,High,240,221,Completed
+T00382,D029,2026-12-18,Bug Fix,Medium,120,80,Completed
+T00383,D030,2026-12-18,Bug Fix,Medium,120,94,Completed
+T00384,D030,2026-12-18,Testing,Medium,120,134,Completed
+T00385,D001,2026-12-19,Refactoring,Medium,120,123,Completed
+T00386,D001,2026-12-19,Feature Development,Medium,120,105,Completed
+T00387,D002,2026-12-19,Testing,Medium,120,150,Completed
+T00388,D003,2026-12-19,Testing,Medium,120,124,Completed
+T00389,D004,2026-12-19,Refactoring,Low,45,57,In Progress
+T00390,D004,2026-12-19,Bug Fix,Low,45,46,Completed
+T00391,D004,2026-12-19,Code Review,Low,45,48,In Progress
+T00392,D004,2026-12-19,Refactoring,High,240,224,In Progress
+T00393,D005,2026-12-19,Code Review,Low,45,34,Completed
+T00394,D006,2026-12-19,Feature Development,Medium,120,112,In Progress
+T00395,D007,2026-12-19,Testing,Medium,120,117,In Progress
+T00396,D008,2026-12-19,Feature Development,High,240,263,Pending
+T00397,D008,2026-12-19,Code Review,Medium,120,74,Completed
+T00398,D009,2026-12-19,Code Review,Medium,120,123,In Progress
+T00399,D009,2026-12-19,Refactoring,Medium,120,120,Completed
+T00400,D009,2026-12-19,Testing,Medium,120,90,Completed
+T00401,D009,2026-12-19,Code Review,High,240,271,Completed
+T00402,D010,2026-12-19,Feature Development,Medium,120,153,Completed
+T00403,D010,2026-12-19,Code Review,Low,45,56,In Progress
+T00404,D010,2026-12-19,Bug Fix,Low,45,52,Completed
+T00405,D011,2026-12-19,Code Review,Low,45,30,In Progress
+T00406,D012,2026-12-19,Refactoring,Medium,120,112,In Progress
+T00407,D012,2026-12-19,Code Review,Medium,120,111,Completed
+T00408,D012,2026-12-19,Feature Development,High,240,300,Completed
+T00409,D013,2026-12-19,Bug Fix,Medium,120,98,Completed
+T00410,D013,2026-12-19,Testing,Low,45,27,Completed
+T00411,D014,2026-12-19,Refactoring,Medium,120,115,Completed
+T00412,D015,2026-12-19,Bug Fix,High,240,295,Completed
+T00413,D015,2026-12-19,Bug Fix,Medium,120,132,Completed
+T00414,D016,2026-12-19,Refactoring,High,240,126,Completed
+T00415,D016,2026-12-19,Refactoring,High,240,159,Completed
+T00416,D017,2026-12-19,Testing,Low,45,25,Completed
+T00417,D018,2026-12-19,Code Review,Low,45,24,Completed
+T00418,D018,2026-12-19,Code Review,Medium,120,130,Completed
+T00419,D019,2026-12-19,Testing,High,240,151,Pending
+T00420,D020,2026-12-19,Refactoring,High,240,214,Completed
+T00421,D020,2026-12-19,Bug Fix,Medium,120,120,Completed
+T00422,D021,2026-12-19,Refactoring,Medium,120,88,Completed
+T00423,D022,2026-12-19,Code Review,Medium,120,117,Completed
+T00424,D022,2026-12-19,Feature Development,High,240,316,Completed
+T00425,D023,2026-12-19,Bug Fix,Low,45,36,Completed
+T00426,D023,2026-12-19,Feature Development,Low,45,50,Completed
+T00427,D024,2026-12-19,Testing,Medium,120,72,Completed
+T00428,D024,2026-12-19,Code Review,High,240,277,Completed
+T00429,D024,2026-12-19,Testing,Medium,120,146,Completed
+T00430,D025,2026-12-19,Feature Development,Medium,120,147,Completed
+T00431,D025,2026-12-19,Code Review,High,240,285,Completed
+T00432,D025,2026-12-19,Bug Fix,Medium,120,136,Completed
+T00433,D025,2026-12-19,Feature Development,Medium,120,92,Pending
+T00434,D026,2026-12-19,Code Review,Medium,120,141,Pending
+T00435,D026,2026-12-19,Code Review,Medium,120,138,Pending
+T00436,D026,2026-12-19,Refactoring,High,240,237,Pending
+T00437,D026,2026-12-19,Testing,Low,45,42,Completed
+T00438,D027,2026-12-19,Code Review,Medium,120,98,Completed
+T00439,D027,2026-12-19,Refactoring,Medium,120,110,In Progress
+T00440,D027,2026-12-19,Code Review,Medium,120,118,In Progress
+T00441,D028,2026-12-19,Refactoring,Medium,120,117,Completed
+T00442,D029,2026-12-19,Refactoring,Low,45,45,Completed
+T00443,D029,2026-12-19,Feature Development,Medium,120,141,Pending
+T00444,D029,2026-12-19,Feature Development,Medium,120,68,Completed
+T00445,D029,2026-12-19,Refactoring,High,240,258,Completed
+T00446,D030,2026-12-19,Code Review,Low,45,48,Completed
+T00447,D030,2026-12-19,Testing,High,240,210,Completed
+T00448,D001,2026-12-20,Bug Fix,Medium,120,77,Completed
+T00449,D002,2026-12-20,Bug Fix,Medium,120,139,Completed
+T00450,D002,2026-12-20,Feature Development,Low,45,72,Completed
+T00451,D002,2026-12-20,Feature Development,Medium,120,88,Completed
+T00452,D002,2026-12-20,Feature Development,High,240,211,Completed
+T00453,D003,2026-12-20,Feature Development,Low,45,53,Completed
+T00454,D003,2026-12-20,Testing,Low,45,33,Completed
+T00455,D003,2026-12-20,Code Review,High,240,305,In Progress
+T00456,D004,2026-12-20,Testing,Low,45,71,Pending
+T00457,D004,2026-12-20,Bug Fix,Low,45,45,Completed
+T00458,D004,2026-12-20,Testing,High,240,202,Completed
+T00459,D005,2026-12-20,Testing,Low,45,42,Completed
+T00460,D005,2026-12-20,Code Review,Low,45,42,Completed
+T00461,D005,2026-12-20,Refactoring,Medium,120,95,Completed
+T00462,D005,2026-12-20,Code Review,Medium,120,155,Completed
+T00463,D006,2026-12-20,Feature Development,High,240,281,Completed
+T00464,D006,2026-12-20,Feature Development,Medium,120,116,Pending
+T00465,D007,2026-12-20,Bug Fix,Medium,120,98,Completed
+T00466,D007,2026-12-20,Bug Fix,High,240,238,In Progress
+T00467,D007,2026-12-20,Code Review,Medium,120,115,Completed
+T00468,D008,2026-12-20,Bug Fix,High,240,200,Completed
+T00469,D009,2026-12-20,Bug Fix,Medium,120,162,Completed
+T00470,D009,2026-12-20,Feature Development,High,240,83,Completed
+T00471,D009,2026-12-20,Feature Development,High,240,306,Completed
+T00472,D010,2026-12-20,Code Review,Low,45,36,In Progress
+T00473,D010,2026-12-20,Refactoring,Low,45,53,Completed
+T00474,D010,2026-12-20,Bug Fix,Medium,120,120,In Progress
+T00475,D010,2026-12-20,Testing,Low,45,37,Completed
+T00476,D011,2026-12-20,Code Review,Low,45,49,Pending
+T00477,D011,2026-12-20,Bug Fix,Low,45,41,Completed
+T00478,D011,2026-12-20,Refactoring,Low,45,56,In Progress
+T00479,D012,2026-12-20,Feature Development,Low,45,49,Completed
+T00480,D012,2026-12-20,Feature Development,Low,45,49,Completed
+T00481,D012,2026-12-20,Code Review,High,240,267,Completed
+T00482,D012,2026-12-20,Code Review,High,240,159,Completed
+T00483,D013,2026-12-20,Refactoring,High,240,264,Completed
+T00484,D014,2026-12-20,Bug Fix,Medium,120,128,In Progress
+T00485,D015,2026-12-20,Bug Fix,Medium,120,109,Completed
+T00486,D016,2026-12-20,Code Review,Low,45,37,In Progress
+T00487,D016,2026-12-20,Feature Development,High,240,282,Completed
+T00488,D016,2026-12-20,Bug Fix,Medium,120,137,In Progress
+T00489,D016,2026-12-20,Code Review,Low,45,44,Completed
+T00490,D017,2026-12-20,Code Review,High,240,270,Completed
+T00491,D017,2026-12-20,Bug Fix,Low,45,40,Completed
+T00492,D017,2026-12-20,Code Review,High,240,192,Completed
+T00493,D017,2026-12-20,Feature Development,Medium,120,165,In Progress
+T00494,D018,2026-12-20,Testing,Low,45,49,In Progress
+T00495,D018,2026-12-20,Refactoring,Low,45,40,Completed
+T00496,D018,2026-12-20,Code Review,Low,45,16,Completed
+T00497,D019,2026-12-20,Code Review,High,240,228,In Progress
+T00498,D019,2026-12-20,Feature Development,Medium,120,102,Completed
+T00499,D019,2026-12-20,Code Review,Medium,120,127,In Progress
+T00500,D019,2026-12-20,Feature Development,Low,45,48,In Progress
+T00501,D020,2026-12-20,Testing,Low,45,46,Completed
+T00502,D020,2026-12-20,Feature Development,Low,45,34,Completed
+T00503,D020,2026-12-20,Bug Fix,Medium,120,137,Pending
+T00504,D021,2026-12-20,Feature Development,High,240,117,Pending
+T00505,D021,2026-12-20,Feature Development,Medium,120,105,Completed
+T00506,D022,2026-12-20,Feature Development,Low,45,40,Completed
+T00507,D022,2026-12-20,Testing,High,240,266,Completed
+T00508,D022,2026-12-20,Refactoring,Low,45,53,Completed
+T00509,D022,2026-12-20,Code Review,Medium,120,173,Completed
+T00510,D023,2026-12-20,Refactoring,Low,45,59,Completed
+T00511,D023,2026-12-20,Code Review,Medium,120,127,In Progress
+T00512,D023,2026-12-20,Testing,Low,45,33,Completed
+T00513,D023,2026-12-20,Code Review,Low,45,37,Completed
+T00514,D024,2026-12-20,Testing,Medium,120,141,Completed
+T00515,D025,2026-12-20,Code Review,High,240,182,Completed
+T00516,D026,2026-12-20,Feature Development,Medium,120,79,In Progress
+T00517,D026,2026-12-20,Bug Fix,Medium,120,101,Pending
+T00518,D027,2026-12-20,Feature Development,Medium,120,128,In Progress
+T00519,D028,2026-12-20,Refactoring,Low,45,33,Completed
+T00520,D029,2026-12-20,Refactoring,High,240,209,Completed
+T00521,D029,2026-12-20,Testing,Medium,120,80,In Progress
+T00522,D030,2026-12-20,Testing,Medium,120,144,Completed
+T00523,D030,2026-12-20,Testing,High,240,176,Completed
+T00524,D001,2026-12-21,Bug Fix,Medium,120,128,Completed
+T00525,D001,2026-12-21,Bug Fix,Low,45,44,Completed
+T00526,D001,2026-12-21,Code Review,Low,45,32,Completed
+T00527,D001,2026-12-21,Refactoring,High,240,256,Completed
+T00528,D002,2026-12-21,Refactoring,Medium,120,99,Completed
+T00529,D003,2026-12-21,Feature Development,Medium,120,27,Completed
+T00530,D003,2026-12-21,Feature Development,Low,45,50,Completed
+T00531,D003,2026-12-21,Testing,Medium,120,79,Pending
+T00532,D003,2026-12-21,Testing,Low,45,56,Completed
+T00533,D004,2026-12-21,Feature Development,Medium,120,142,Completed
+T00534,D005,2026-12-21,Bug Fix,Medium,120,122,In Progress
+T00535,D005,2026-12-21,Code Review,Medium,120,100,Completed
+T00536,D005,2026-12-21,Refactoring,Medium,120,89,Completed
+T00537,D005,2026-12-21,Feature Development,Medium,120,86,Completed
+T00538,D006,2026-12-21,Refactoring,Medium,120,93,In Progress
+T00539,D006,2026-12-21,Bug Fix,Medium,120,25,Completed
+T00540,D007,2026-12-21,Code Review,Low,45,34,Completed
+T00541,D008,2026-12-21,Refactoring,Medium,120,128,Completed
+T00542,D008,2026-12-21,Refactoring,Medium,120,91,Completed
+T00543,D008,2026-12-21,Code Review,Medium,120,123,In Progress
+T00544,D009,2026-12-21,Code Review,Medium,120,130,Completed
+T00545,D010,2026-12-21,Feature Development,Medium,120,132,Completed
+T00546,D010,2026-12-21,Refactoring,Medium,120,136,Completed
+T00547,D011,2026-12-21,Testing,Low,45,43,Completed
+T00548,D011,2026-12-21,Testing,Low,45,40,In Progress
+T00549,D012,2026-12-21,Code Review,High,240,255,Completed
+T00550,D012,2026-12-21,Feature Development,Medium,120,88,Completed
+T00551,D012,2026-12-21,Feature Development,Medium,120,135,Completed
+T00552,D012,2026-12-21,Testing,Low,45,38,Completed
+T00553,D013,2026-12-21,Feature Development,Medium,120,141,Completed
+T00554,D013,2026-12-21,Code Review,Low,45,45,Completed
+T00555,D014,2026-12-21,Code Review,Medium,120,136,Completed
+T00556,D015,2026-12-21,Refactoring,Low,45,66,Completed
+T00557,D015,2026-12-21,Testing,Low,45,39,In Progress
+T00558,D015,2026-12-21,Code Review,Medium,120,102,Pending
+T00559,D016,2026-12-21,Bug Fix,Low,45,44,Completed
+T00560,D016,2026-12-21,Feature Development,Medium,120,97,Completed
+T00561,D017,2026-12-21,Feature Development,High,240,226,Pending
+T00562,D017,2026-12-21,Feature Development,Low,45,52,Completed
+T00563,D017,2026-12-21,Feature Development,Medium,120,93,Completed
+T00564,D018,2026-12-21,Refactoring,Medium,120,101,In Progress
+T00565,D019,2026-12-21,Code Review,Medium,120,129,Completed
+T00566,D019,2026-12-21,Refactoring,High,240,241,In Progress
+T00567,D019,2026-12-21,Code Review,Medium,120,157,Completed
+T00568,D020,2026-12-21,Bug Fix,Low,45,48,In Progress
+T00569,D020,2026-12-21,Feature Development,Low,45,47,Completed
+T00570,D020,2026-12-21,Refactoring,Low,45,57,Pending
+T00571,D020,2026-12-21,Refactoring,Low,45,56,Pending
+T00572,D021,2026-12-21,Bug Fix,High,240,353,Completed
+T00573,D022,2026-12-21,Bug Fix,Medium,120,127,Completed
+T00574,D022,2026-12-21,Refactoring,High,240,247,Completed
+T00575,D022,2026-12-21,Code Review,High,240,260,Completed
+T00576,D022,2026-12-21,Bug Fix,High,240,299,Completed
+T00577,D023,2026-12-21,Feature Development,Low,45,39,Completed
+T00578,D024,2026-12-21,Code Review,Low,45,63,Completed
+T00579,D025,2026-12-21,Feature Development,Medium,120,107,Pending
+T00580,D025,2026-12-21,Refactoring,High,240,232,Completed
+T00581,D025,2026-12-21,Refactoring,Low,45,23,Completed
+T00582,D026,2026-12-21,Refactoring,High,240,240,Pending
+T00583,D026,2026-12-21,Code Review,Medium,120,56,In Progress
+T00584,D027,2026-12-21,Feature Development,Low,45,54,Completed
+T00585,D027,2026-12-21,Code Review,High,240,222,Completed
+T00586,D027,2026-12-21,Refactoring,Medium,120,99,Completed
+T00587,D028,2026-12-21,Feature Development,High,240,268,Pending
+T00588,D028,2026-12-21,Feature Development,Medium,120,135,Completed
+T00589,D028,2026-12-21,Feature Development,Low,45,34,Completed
+T00590,D028,2026-12-21,Testing,Low,45,63,Completed
+T00591,D029,2026-12-21,Code Review,Medium,120,112,Completed
+T00592,D029,2026-12-21,Testing,Low,45,51,Completed
+T00593,D029,2026-12-21,Bug Fix,Medium,120,98,Completed
+T00594,D029,2026-12-21,Feature Development,Low,45,41,Completed
+T00595,D030,2026-12-21,Bug Fix,Medium,120,134,Completed
+T00596,D030,2026-12-21,Testing,High,240,210,Completed
+T00597,D030,2026-12-21,Feature Development,High,240,335,Pending
+T00598,D001,2026-12-22,Refactoring,Medium,120,107,In Progress
+T00599,D001,2026-12-22,Refactoring,High,240,228,Completed
+T00600,D001,2026-12-22,Bug Fix,Medium,120,100,Completed
+T00601,D002,2026-12-22,Bug Fix,Medium,120,129,Completed
+T00602,D002,2026-12-22,Code Review,Medium,120,122,Completed
+T00603,D003,2026-12-22,Feature Development,Low,45,49,Completed
+T00604,D004,2026-12-22,Code Review,Medium,120,131,Completed
+T00605,D004,2026-12-22,Testing,Medium,120,110,Completed
+T00606,D004,2026-12-22,Testing,High,240,207,Completed
+T00607,D005,2026-12-22,Code Review,High,240,303,In Progress
+T00608,D005,2026-12-22,Bug Fix,High,240,303,Completed
+T00609,D006,2026-12-22,Testing,High,240,150,Completed
+T00610,D006,2026-12-22,Code Review,High,240,294,Completed
+T00611,D006,2026-12-22,Code Review,High,240,233,Completed
+T00612,D006,2026-12-22,Testing,High,240,284,Completed
+T00613,D007,2026-12-22,Feature Development,Medium,120,147,Completed
+T00614,D007,2026-12-22,Code Review,Low,45,48,Pending
+T00615,D007,2026-12-22,Testing,Medium,120,163,Completed
+T00616,D007,2026-12-22,Testing,Low,45,49,Pending
+T00617,D008,2026-12-22,Code Review,Medium,120,168,Completed
+T00618,D008,2026-12-22,Testing,Medium,120,135,Completed
+T00619,D008,2026-12-22,Code Review,Low,45,48,Completed
+T00620,D009,2026-12-22,Refactoring,High,240,247,Completed
+T00621,D009,2026-12-22,Testing,Low,45,37,Completed
+T00622,D010,2026-12-22,Feature Development,Medium,120,118,Completed
+T00623,D011,2026-12-22,Bug Fix,Medium,120,119,Completed
+T00624,D011,2026-12-22,Code Review,High,240,221,Completed
+T00625,D011,2026-12-22,Code Review,High,240,199,Completed
+T00626,D011,2026-12-22,Feature Development,Medium,120,165,Completed
+T00627,D012,2026-12-22,Refactoring,Medium,120,138,Completed
+T00628,D012,2026-12-22,Feature Development,Low,45,58,Pending
+T00629,D013,2026-12-22,Bug Fix,Medium,120,147,Completed
+T00630,D013,2026-12-22,Refactoring,Medium,120,148,Completed
+T00631,D013,2026-12-22,Testing,Low,45,55,Completed
+T00632,D014,2026-12-22,Refactoring,Low,45,30,Completed
+T00633,D015,2026-12-22,Refactoring,High,240,230,Completed
+T00634,D015,2026-12-22,Code Review,Medium,120,134,Pending
+T00635,D016,2026-12-22,Code Review,Medium,120,146,Completed
+T00636,D016,2026-12-22,Code Review,Medium,120,104,Completed
+T00637,D017,2026-12-22,Bug Fix,Medium,120,105,Completed
+T00638,D017,2026-12-22,Bug Fix,Low,45,45,Completed
+T00639,D018,2026-12-22,Feature Development,Medium,120,107,Completed
+T00640,D018,2026-12-22,Testing,Low,45,61,In Progress
+T00641,D018,2026-12-22,Code Review,Medium,120,139,Completed
+T00642,D018,2026-12-22,Testing,High,240,230,In Progress
+T00643,D019,2026-12-22,Code Review,Medium,120,138,Pending
+T00644,D019,2026-12-22,Refactoring,Medium,120,170,In Progress
+T00645,D019,2026-12-22,Refactoring,Medium,120,89,Completed
+T00646,D020,2026-12-22,Refactoring,High,240,270,Completed
+T00647,D020,2026-12-22,Testing,Low,45,43,Completed
+T00648,D020,2026-12-22,Code Review,Medium,120,73,Pending
+T00649,D021,2026-12-22,Feature Development,Medium,120,131,Completed
+T00650,D021,2026-12-22,Feature Development,Low,45,36,In Progress
+T00651,D021,2026-12-22,Refactoring,High,240,341,Completed
+T00652,D021,2026-12-22,Testing,Medium,120,117,Pending
+T00653,D022,2026-12-22,Testing,High,240,392,Completed
+T00654,D022,2026-12-22,Bug Fix,Low,45,26,Completed
+T00655,D023,2026-12-22,Refactoring,Medium,120,64,Completed
+T00656,D024,2026-12-22,Testing,Medium,120,150,Completed
+T00657,D024,2026-12-22,Testing,Medium,120,100,Completed
+T00658,D024,2026-12-22,Feature Development,Medium,120,131,In Progress
+T00659,D025,2026-12-22,Testing,Medium,120,93,Completed
+T00660,D026,2026-12-22,Bug Fix,High,240,308,Completed
+T00661,D027,2026-12-22,Refactoring,High,240,52,Completed
+T00662,D027,2026-12-22,Testing,High,240,225,In Progress
+T00663,D027,2026-12-22,Refactoring,Low,45,56,Completed
+T00664,D027,2026-12-22,Code Review,Medium,120,120,Completed
+T00665,D028,2026-12-22,Testing,Low,45,45,Completed
+T00666,D028,2026-12-22,Bug Fix,Low,45,50,Completed
+T00667,D029,2026-12-22,Feature Development,High,240,259,Completed
+T00668,D029,2026-12-22,Bug Fix,High,240,204,Completed
+T00669,D029,2026-12-22,Testing,High,240,247,Completed
+T00670,D030,2026-12-22,Testing,Medium,120,111,In Progress
+T00671,D030,2026-12-22,Refactoring,Low,45,44,Completed
+T00672,D001,2026-12-23,Testing,Medium,120,132,Completed
+T00673,D001,2026-12-23,Testing,High,240,307,Completed
+T00674,D002,2026-12-23,Code Review,Medium,120,130,Completed
+T00675,D002,2026-12-23,Testing,Medium,120,113,Completed
+T00676,D003,2026-12-23,Bug Fix,Medium,120,147,Pending
+T00677,D003,2026-12-23,Refactoring,Low,45,28,In Progress
+T00678,D004,2026-12-23,Bug Fix,Medium,120,159,Completed
+T00679,D004,2026-12-23,Refactoring,High,240,268,Completed
+T00680,D004,2026-12-23,Refactoring,Low,45,41,Completed
+T00681,D005,2026-12-23,Refactoring,Low,45,55,Completed
+T00682,D006,2026-12-23,Code Review,Medium,120,110,Completed
+T00683,D006,2026-12-23,Refactoring,High,240,230,Completed
+T00684,D006,2026-12-23,Feature Development,Low,45,45,Completed
+T00685,D006,2026-12-23,Testing,Medium,120,161,Completed
+T00686,D007,2026-12-23,Feature Development,High,240,267,Completed
+T00687,D007,2026-12-23,Bug Fix,Medium,120,201,Completed
+T00688,D007,2026-12-23,Code Review,Medium,120,91,Completed
+T00689,D007,2026-12-23,Bug Fix,High,240,250,Completed
+T00690,D008,2026-12-23,Feature Development,Medium,120,151,Completed
+T00691,D008,2026-12-23,Testing,Medium,120,140,Completed
+T00692,D008,2026-12-23,Feature Development,Low,45,42,Completed
+T00693,D008,2026-12-23,Code Review,Low,45,53,Completed
+T00694,D009,2026-12-23,Bug Fix,Low,45,38,Completed
+T00695,D009,2026-12-23,Code Review,Medium,120,164,Completed
+T00696,D010,2026-12-23,Refactoring,Low,45,34,Completed
+T00697,D010,2026-12-23,Code Review,Low,45,63,Completed
+T00698,D011,2026-12-23,Bug Fix,Medium,120,74,Completed
+T00699,D011,2026-12-23,Code Review,High,240,137,Completed
+T00700,D011,2026-12-23,Testing,Medium,120,138,Completed
+T00701,D011,2026-12-23,Refactoring,Medium,120,100,Completed
+T00702,D012,2026-12-23,Bug Fix,Low,45,54,Completed
+T00703,D013,2026-12-23,Testing,Medium,120,169,Completed
+T00704,D013,2026-12-23,Feature Development,Low,45,53,Completed
+T00705,D014,2026-12-23,Code Review,High,240,175,Completed
+T00706,D014,2026-12-23,Bug Fix,Low,45,53,Completed
+T00707,D014,2026-12-23,Refactoring,Medium,120,81,Completed
+T00708,D014,2026-12-23,Code Review,Low,45,50,In Progress
+T00709,D015,2026-12-23,Refactoring,Low,45,37,Completed
+T00710,D016,2026-12-23,Code Review,Low,45,42,Completed
+T00711,D016,2026-12-23,Testing,Low,45,53,In Progress
+T00712,D016,2026-12-23,Testing,Medium,120,113,Completed
+T00713,D016,2026-12-23,Refactoring,Low,45,55,Completed
+T00714,D017,2026-12-23,Bug Fix,Medium,120,182,In Progress
+T00715,D018,2026-12-23,Feature Development,Low,45,64,In Progress
+T00716,D018,2026-12-23,Code Review,Low,45,36,Completed
+T00717,D018,2026-12-23,Refactoring,Medium,120,87,Completed
+T00718,D019,2026-12-23,Testing,High,240,290,In Progress
+T00719,D019,2026-12-23,Feature Development,Medium,120,97,Completed
+T00720,D019,2026-12-23,Bug Fix,Medium,120,95,Completed
+T00721,D019,2026-12-23,Testing,Medium,120,71,Completed
+T00722,D020,2026-12-23,Bug Fix,Low,45,37,Completed
+T00723,D020,2026-12-23,Refactoring,Medium,120,142,In Progress
+T00724,D020,2026-12-23,Refactoring,High,240,238,Completed
+T00725,D020,2026-12-23,Refactoring,Low,45,45,Completed
+T00726,D021,2026-12-23,Testing,Medium,120,166,Completed
+T00727,D022,2026-12-23,Bug Fix,Low,45,31,Completed
+T00728,D022,2026-12-23,Refactoring,Medium,120,103,Completed
+T00729,D022,2026-12-23,Refactoring,Medium,120,100,In Progress
+T00730,D023,2026-12-23,Feature Development,High,240,110,Completed
+T00731,D023,2026-12-23,Refactoring,High,240,277,In Progress
+T00732,D023,2026-12-23,Feature Development,Low,45,58,Completed
+T00733,D023,2026-12-23,Bug Fix,Medium,120,94,In Progress
+T00734,D024,2026-12-23,Testing,High,240,142,Completed
+T00735,D024,2026-12-23,Refactoring,High,240,315,Completed
+T00736,D024,2026-12-23,Bug Fix,High,240,313,Completed
+T00737,D025,2026-12-23,Feature Development,Medium,120,127,In Progress
+T00738,D025,2026-12-23,Feature Development,High,240,225,Completed
+T00739,D026,2026-12-23,Code Review,Medium,120,112,In Progress
+T00740,D026,2026-12-23,Bug Fix,Low,45,49,In Progress
+T00741,D026,2026-12-23,Code Review,Medium,120,166,Completed
+T00742,D027,2026-12-23,Bug Fix,Medium,120,100,Completed
+T00743,D027,2026-12-23,Testing,High,240,281,Completed
+T00744,D028,2026-12-23,Bug Fix,Medium,120,131,In Progress
+T00745,D028,2026-12-23,Code Review,High,240,224,Completed
+T00746,D028,2026-12-23,Feature Development,Low,45,53,Pending
+T00747,D028,2026-12-23,Testing,Medium,120,120,Completed
+T00748,D029,2026-12-23,Feature Development,Low,45,14,Pending
+T00749,D029,2026-12-23,Code Review,Medium,120,164,Completed
+T00750,D029,2026-12-23,Code Review,High,240,141,Pending
+T00751,D030,2026-12-23,Feature Development,Low,45,57,In Progress
+T00752,D030,2026-12-23,Feature Development,High,240,276,Completed
+T00753,D030,2026-12-23,Bug Fix,Medium,120,120,Completed
+T00754,D030,2026-12-23,Feature Development,Low,45,44,Pending
+T00755,D001,2026-12-24,Refactoring,High,240,395,Completed
+T00756,D001,2026-12-24,Testing,High,240,249,Completed
+T00757,D001,2026-12-24,Testing,High,240,187,Completed
+T00758,D002,2026-12-24,Code Review,Medium,120,139,Pending
+T00759,D002,2026-12-24,Code Review,Medium,120,96,Completed
+T00760,D003,2026-12-24,Refactoring,Low,45,49,Completed
+T00761,D003,2026-12-24,Code Review,High,240,152,Completed
+T00762,D003,2026-12-24,Feature Development,Medium,120,126,Pending
+T00763,D003,2026-12-24,Testing,Medium,120,152,Completed
+T00764,D004,2026-12-24,Code Review,Medium,120,110,Completed
+T00765,D004,2026-12-24,Testing,Medium,120,140,Completed
+T00766,D005,2026-12-24,Code Review,High,240,267,Completed
+T00767,D005,2026-12-24,Code Review,High,240,310,In Progress
+T00768,D006,2026-12-24,Bug Fix,Low,45,40,In Progress
+T00769,D007,2026-12-24,Code Review,Medium,120,157,In Progress
+T00770,D007,2026-12-24,Refactoring,Medium,120,126,Completed
+T00771,D008,2026-12-24,Testing,Low,45,44,Completed
+T00772,D008,2026-12-24,Feature Development,Medium,120,115,Completed
+T00773,D008,2026-12-24,Refactoring,Medium,120,131,Completed
+T00774,D009,2026-12-24,Code Review,Medium,120,110,In Progress
+T00775,D009,2026-12-24,Refactoring,Medium,120,141,Pending
+T00776,D010,2026-12-24,Refactoring,Medium,120,87,Pending
+T00777,D011,2026-12-24,Refactoring,Low,45,34,Completed
+T00778,D012,2026-12-24,Feature Development,Medium,120,108,Completed
+T00779,D012,2026-12-24,Bug Fix,Medium,120,87,Completed
+T00780,D012,2026-12-24,Refactoring,Low,45,42,Completed
+T00781,D012,2026-12-24,Refactoring,Low,45,39,Completed
+T00782,D013,2026-12-24,Refactoring,Medium,120,164,Completed
+T00783,D014,2026-12-24,Bug Fix,Low,45,50,Completed
+T00784,D014,2026-12-24,Bug Fix,High,240,349,Completed
+T00785,D015,2026-12-24,Feature Development,Medium,120,139,Completed
+T00786,D015,2026-12-24,Code Review,High,240,281,In Progress
+T00787,D015,2026-12-24,Code Review,Medium,120,118,Completed
+T00788,D015,2026-12-24,Testing,High,240,167,Completed
+T00789,D016,2026-12-24,Bug Fix,Low,45,32,Completed
+T00790,D016,2026-12-24,Code Review,Low,45,25,Completed
+T00791,D016,2026-12-24,Testing,High,240,202,Completed
+T00792,D016,2026-12-24,Code Review,Medium,120,98,Completed
+T00793,D017,2026-12-24,Feature Development,Medium,120,127,Completed
+T00794,D017,2026-12-24,Bug Fix,Low,45,44,Completed
+T00795,D017,2026-12-24,Feature Development,High,240,179,Completed
+T00796,D017,2026-12-24,Refactoring,High,240,256,In Progress
+T00797,D018,2026-12-24,Code Review,High,240,313,Completed
+T00798,D018,2026-12-24,Bug Fix,Medium,120,119,Completed
+T00799,D018,2026-12-24,Testing,Medium,120,120,In Progress
+T00800,D018,2026-12-24,Feature Development,Low,45,50,Completed
+T00801,D019,2026-12-24,Bug Fix,Medium,120,113,In Progress
+T00802,D020,2026-12-24,Feature Development,Medium,120,88,In Progress
+T00803,D020,2026-12-24,Feature Development,Low,45,60,Pending
+T00804,D020,2026-12-24,Refactoring,High,240,285,In Progress
+T00805,D021,2026-12-24,Refactoring,High,240,220,Completed
+T00806,D021,2026-12-24,Testing,Medium,120,77,Completed
+T00807,D021,2026-12-24,Bug Fix,Medium,120,90,Completed
+T00808,D022,2026-12-24,Feature Development,Medium,120,124,Completed
+T00809,D022,2026-12-24,Refactoring,High,240,285,In Progress
+T00810,D022,2026-12-24,Refactoring,Medium,120,175,Completed
+T00811,D022,2026-12-24,Refactoring,Medium,120,113,Completed
+T00812,D023,2026-12-24,Feature Development,High,240,169,In Progress
+T00813,D023,2026-12-24,Code Review,Medium,120,136,Pending
+T00814,D024,2026-12-24,Testing,High,240,167,Completed
+T00815,D024,2026-12-24,Bug Fix,Low,45,41,Completed
+T00816,D025,2026-12-24,Bug Fix,Medium,120,72,Completed
+T00817,D025,2026-12-24,Code Review,Low,45,38,Completed
+T00818,D026,2026-12-24,Testing,Medium,120,121,Completed
+T00819,D026,2026-12-24,Testing,High,240,251,Completed
+T00820,D026,2026-12-24,Code Review,Low,45,63,Completed
+T00821,D026,2026-12-24,Refactoring,Medium,120,106,In Progress
+T00822,D027,2026-12-24,Refactoring,Medium,120,172,Completed
+T00823,D028,2026-12-24,Refactoring,Medium,120,117,Pending
+T00824,D028,2026-12-24,Testing,Low,45,55,In Progress
+T00825,D028,2026-12-24,Code Review,Medium,120,51,In Progress
+T00826,D029,2026-12-24,Refactoring,Medium,120,99,Completed
+T00827,D029,2026-12-24,Feature Development,Low,45,44,Completed
+T00828,D030,2026-12-24,Bug Fix,Medium,120,80,Completed
+T00829,D030,2026-12-24,Testing,Low,45,43,Completed
+T00830,D001,2026-12-25,Refactoring,Low,45,32,Completed
+T00831,D002,2026-12-25,Bug Fix,Low,45,45,In Progress
+T00832,D002,2026-12-25,Feature Development,Medium,120,109,Completed
+T00833,D003,2026-12-25,Code Review,Low,45,58,Completed
+T00834,D003,2026-12-25,Code Review,High,240,291,Completed
+T00835,D004,2026-12-25,Bug Fix,Low,45,60,Pending
+T00836,D005,2026-12-25,Refactoring,Low,45,34,Completed
+T00837,D005,2026-12-25,Testing,High,240,300,Pending
+T00838,D005,2026-12-25,Feature Development,High,240,315,Completed
+T00839,D005,2026-12-25,Code Review,Low,45,54,Completed
+T00840,D006,2026-12-25,Feature Development,Low,45,46,Completed
+T00841,D007,2026-12-25,Code Review,Medium,120,82,Completed
+T00842,D007,2026-12-25,Refactoring,Medium,120,147,Completed
+T00843,D007,2026-12-25,Testing,Medium,120,99,Completed
+T00844,D008,2026-12-25,Feature Development,Medium,120,134,In Progress
+T00845,D009,2026-12-25,Testing,Medium,120,101,Completed
+T00846,D009,2026-12-25,Feature Development,Medium,120,134,Completed
+T00847,D009,2026-12-25,Code Review,Medium,120,133,Pending
+T00848,D010,2026-12-25,Feature Development,Medium,120,151,Completed
+T00849,D010,2026-12-25,Feature Development,Medium,120,131,Completed
+T00850,D010,2026-12-25,Feature Development,Medium,120,113,Completed
+T00851,D010,2026-12-25,Refactoring,Medium,120,101,Pending
+T00852,D011,2026-12-25,Testing,Low,45,31,Completed
+T00853,D011,2026-12-25,Testing,Low,45,41,Completed
+T00854,D011,2026-12-25,Testing,High,240,289,In Progress
+T00855,D012,2026-12-25,Testing,High,240,273,Completed
+T00856,D012,2026-12-25,Testing,Low,45,41,Completed
+T00857,D012,2026-12-25,Bug Fix,Medium,120,116,Pending
+T00858,D013,2026-12-25,Refactoring,Medium,120,107,Completed
+T00859,D013,2026-12-25,Feature Development,Low,45,44,Completed
+T00860,D014,2026-12-25,Testing,High,240,281,Completed
+T00861,D014,2026-12-25,Bug Fix,Medium,120,82,Completed
+T00862,D014,2026-12-25,Refactoring,High,240,262,Completed
+T00863,D014,2026-12-25,Feature Development,Low,45,51,In Progress
+T00864,D015,2026-12-25,Code Review,Medium,120,144,In Progress
+T00865,D015,2026-12-25,Testing,Medium,120,67,Completed
+T00866,D015,2026-12-25,Code Review,High,240,194,Completed
+T00867,D015,2026-12-25,Refactoring,High,240,231,In Progress
+T00868,D016,2026-12-25,Refactoring,High,240,173,Completed
+T00869,D017,2026-12-25,Testing,High,240,266,Completed
+T00870,D017,2026-12-25,Feature Development,Low,45,46,Completed
+T00871,D017,2026-12-25,Testing,High,240,202,Completed
+T00872,D017,2026-12-25,Testing,Medium,120,139,Pending
+T00873,D018,2026-12-25,Code Review,High,240,330,Completed
+T00874,D018,2026-12-25,Refactoring,Low,45,24,In Progress
+T00875,D018,2026-12-25,Bug Fix,Medium,120,103,Completed
+T00876,D018,2026-12-25,Bug Fix,Medium,120,98,Completed
+T00877,D019,2026-12-25,Code Review,Medium,120,74,Completed
+T00878,D020,2026-12-25,Code Review,High,240,200,In Progress
+T00879,D021,2026-12-25,Bug Fix,Medium,120,167,Completed
+T00880,D021,2026-12-25,Refactoring,Medium,120,134,In Progress
+T00881,D021,2026-12-25,Testing,Low,45,46,Completed
+T00882,D022,2026-12-25,Feature Development,High,240,273,Completed
+T00883,D022,2026-12-25,Feature Development,Medium,120,133,Completed
+T00884,D023,2026-12-25,Feature Development,Medium,120,119,Completed
+T00885,D024,2026-12-25,Bug Fix,Low,45,44,In Progress
+T00886,D024,2026-12-25,Feature Development,Low,45,27,In Progress
+T00887,D024,2026-12-25,Code Review,Medium,120,144,Completed
+T00888,D025,2026-12-25,Testing,Medium,120,150,Completed
+T00889,D025,2026-12-25,Code Review,Medium,120,148,Completed
+T00890,D026,2026-12-25,Code Review,Medium,120,119,Completed
+T00891,D026,2026-12-25,Feature Development,Low,45,32,Completed
+T00892,D026,2026-12-25,Code Review,Low,45,47,Completed
+T00893,D027,2026-12-25,Testing,Medium,120,101,Completed
+T00894,D027,2026-12-25,Bug Fix,Medium,120,81,In Progress
+T00895,D027,2026-12-25,Testing,Low,45,40,Completed
+T00896,D027,2026-12-25,Testing,Low,45,43,Completed
+T00897,D028,2026-12-25,Feature Development,Medium,120,148,Completed
+T00898,D029,2026-12-25,Bug Fix,Medium,120,172,Completed
+T00899,D029,2026-12-25,Feature Development,Low,45,34,Pending
+T00900,D029,2026-12-25,Feature Development,Medium,120,98,Pending
+T00901,D030,2026-12-25,Testing,Medium,120,90,In Progress
+T00902,D030,2026-12-25,Testing,High,240,304,Completed
+T00903,D030,2026-12-25,Code Review,Low,45,38,Completed
+T00904,D001,2026-12-26,Code Review,Medium,120,129,Completed
+T00905,D002,2026-12-26,Bug Fix,High,240,236,Completed
+T00906,D002,2026-12-26,Bug Fix,Medium,120,112,Completed
+T00907,D003,2026-12-26,Code Review,High,240,173,In Progress
+T00908,D004,2026-12-26,Refactoring,High,240,263,Completed
+T00909,D005,2026-12-26,Feature Development,Low,45,62,In Progress
+T00910,D006,2026-12-26,Refactoring,Medium,120,155,In Progress
+T00911,D006,2026-12-26,Code Review,Medium,120,128,Completed
+T00912,D007,2026-12-26,Feature Development,Medium,120,108,Pending
+T00913,D007,2026-12-26,Refactoring,Medium,120,120,Completed
+T00914,D007,2026-12-26,Refactoring,Medium,120,88,Pending
+T00915,D007,2026-12-26,Code Review,Medium,120,83,Completed
+T00916,D008,2026-12-26,Bug Fix,Low,45,38,Completed
+T00917,D008,2026-12-26,Code Review,Low,45,32,Completed
+T00918,D008,2026-12-26,Feature Development,High,240,156,Completed
+T00919,D009,2026-12-26,Testing,Medium,120,137,Pending
+T00920,D009,2026-12-26,Bug Fix,Medium,120,137,In Progress
+T00921,D009,2026-12-26,Bug Fix,Low,45,25,Completed
+T00922,D010,2026-12-26,Refactoring,Medium,120,103,Completed
+T00923,D010,2026-12-26,Refactoring,High,240,234,In Progress
+T00924,D010,2026-12-26,Code Review,Medium,120,126,Completed
+T00925,D011,2026-12-26,Feature Development,High,240,231,Completed
+T00926,D012,2026-12-26,Code Review,Medium,120,111,Completed
+T00927,D013,2026-12-26,Code Review,High,240,258,Completed
+T00928,D013,2026-12-26,Testing,High,240,362,Completed
+T00929,D014,2026-12-26,Feature Development,Medium,120,124,Completed
+T00930,D014,2026-12-26,Refactoring,Medium,120,137,Pending
+T00931,D015,2026-12-26,Testing,Low,45,47,Pending
+T00932,D015,2026-12-26,Feature Development,Low,45,43,Completed
+T00933,D015,2026-12-26,Testing,High,240,211,Completed
+T00934,D015,2026-12-26,Refactoring,Medium,120,57,Completed
+T00935,D016,2026-12-26,Testing,Medium,120,101,Completed
+T00936,D017,2026-12-26,Testing,High,240,174,Completed
+T00937,D017,2026-12-26,Refactoring,Low,45,52,In Progress
+T00938,D017,2026-12-26,Testing,Medium,120,184,Completed
+T00939,D017,2026-12-26,Testing,Low,45,51,Completed
+T00940,D018,2026-12-26,Bug Fix,Low,45,52,In Progress
+T00941,D018,2026-12-26,Code Review,Low,45,37,Completed
+T00942,D019,2026-12-26,Code Review,High,240,282,Completed
+T00943,D019,2026-12-26,Refactoring,Medium,120,95,Completed
+T00944,D019,2026-12-26,Refactoring,Medium,120,95,Completed
+T00945,D020,2026-12-26,Feature Development,Medium,120,140,In Progress
+T00946,D021,2026-12-26,Code Review,Medium,120,133,Completed
+T00947,D022,2026-12-26,Feature Development,Medium,120,152,Pending
+T00948,D022,2026-12-26,Testing,Medium,120,107,Completed
+T00949,D023,2026-12-26,Code Review,Medium,120,71,Completed
+T00950,D023,2026-12-26,Bug Fix,Medium,120,116,Completed
+T00951,D024,2026-12-26,Bug Fix,Medium,120,95,In Progress
+T00952,D024,2026-12-26,Refactoring,High,240,172,Completed
+T00953,D024,2026-12-26,Refactoring,Medium,120,120,Completed
+T00954,D025,2026-12-26,Refactoring,Medium,120,173,Pending
+T00955,D026,2026-12-26,Code Review,High,240,264,Pending
+T00956,D026,2026-12-26,Code Review,High,240,180,Completed
+T00957,D027,2026-12-26,Refactoring,Low,45,59,Completed
+T00958,D027,2026-12-26,Bug Fix,High,240,274,Completed
+T00959,D028,2026-12-26,Testing,Medium,120,90,Completed
+T00960,D028,2026-12-26,Testing,Low,45,49,Completed
+T00961,D028,2026-12-26,Code Review,High,240,229,In Progress
+T00962,D029,2026-12-26,Code Review,High,240,306,Completed
+T00963,D030,2026-12-26,Bug Fix,High,240,231,Completed
+T00964,D030,2026-12-26,Refactoring,High,240,272,Completed
+T00965,D001,2026-12-27,Feature Development,High,240,238,Completed
+T00966,D001,2026-12-27,Testing,Medium,120,65,Completed
+T00967,D002,2026-12-27,Feature Development,High,240,181,Completed
+T00968,D002,2026-12-27,Code Review,Low,45,60,Completed
+T00969,D002,2026-12-27,Feature Development,Low,45,24,Completed
+T00970,D002,2026-12-27,Code Review,Low,45,22,In Progress
+T00971,D003,2026-12-27,Code Review,Low,45,32,Completed
+T00972,D003,2026-12-27,Testing,Medium,120,108,Completed
+T00973,D003,2026-12-27,Testing,Low,45,53,Completed
+T00974,D004,2026-12-27,Bug Fix,Medium,120,110,Pending
+T00975,D005,2026-12-27,Testing,Medium,120,156,Completed
+T00976,D006,2026-12-27,Bug Fix,Medium,120,90,Completed
+T00977,D006,2026-12-27,Feature Development,Medium,120,141,Completed
+T00978,D007,2026-12-27,Code Review,Medium,120,111,Completed
+T00979,D007,2026-12-27,Refactoring,Low,45,38,Pending
+T00980,D007,2026-12-27,Bug Fix,Medium,120,124,Completed
+T00981,D008,2026-12-27,Bug Fix,Medium,120,104,In Progress
+T00982,D008,2026-12-27,Feature Development,High,240,252,Completed
+T00983,D009,2026-12-27,Feature Development,Low,45,40,Completed
+T00984,D009,2026-12-27,Code Review,Low,45,61,Completed
+T00985,D010,2026-12-27,Code Review,Low,45,31,Completed
+T00986,D010,2026-12-27,Bug Fix,Medium,120,147,Completed
+T00987,D010,2026-12-27,Testing,Medium,120,120,In Progress
+T00988,D011,2026-12-27,Testing,Low,45,48,Completed
+T00989,D011,2026-12-27,Testing,Medium,120,129,Completed
+T00990,D011,2026-12-27,Testing,High,240,296,In Progress
+T00991,D011,2026-12-27,Feature Development,Medium,120,105,Completed
+T00992,D012,2026-12-27,Bug Fix,Medium,120,109,Completed
+T00993,D013,2026-12-27,Bug Fix,Medium,120,65,Completed
+T00994,D014,2026-12-27,Bug Fix,Medium,120,114,Completed
+T00995,D014,2026-12-27,Feature Development,Low,45,46,Completed
+T00996,D015,2026-12-27,Code Review,Medium,120,121,In Progress
+T00997,D015,2026-12-27,Refactoring,Medium,120,114,Pending
+T00998,D016,2026-12-27,Bug Fix,Low,45,47,Completed
+T00999,D017,2026-12-27,Testing,Low,45,31,Completed
+T01000,D017,2026-12-27,Feature Development,High,240,278,Completed
+T01001,D017,2026-12-27,Code Review,Medium,120,128,Completed
+T01002,D017,2026-12-27,Code Review,Medium,120,41,Completed
+T01003,D018,2026-12-27,Testing,Medium,120,188,In Progress
+T01004,D018,2026-12-27,Code Review,Medium,120,103,Completed
+T01005,D019,2026-12-27,Testing,Medium,120,79,In Progress
+T01006,D020,2026-12-27,Bug Fix,Medium,120,102,Completed
+T01007,D020,2026-12-27,Testing,Medium,120,121,Pending
+T01008,D021,2026-12-27,Bug Fix,Medium,120,132,Completed
+T01009,D021,2026-12-27,Code Review,Medium,120,96,Pending
+T01010,D021,2026-12-27,Code Review,Medium,120,131,Completed
+T01011,D022,2026-12-27,Testing,Low,45,46,Completed
+T01012,D022,2026-12-27,Testing,Medium,120,148,Completed
+T01013,D023,2026-12-27,Code Review,Low,45,60,Completed
+T01014,D024,2026-12-27,Testing,High,240,150,Completed
+T01015,D025,2026-12-27,Code Review,Low,45,40,Completed
+T01016,D025,2026-12-27,Refactoring,Medium,120,88,Completed
+T01017,D026,2026-12-27,Testing,Medium,120,133,Completed
+T01018,D026,2026-12-27,Testing,Medium,120,119,In Progress
+T01019,D026,2026-12-27,Refactoring,High,240,208,Completed
+T01020,D027,2026-12-27,Refactoring,Medium,120,117,Completed
+T01021,D027,2026-12-27,Feature Development,Low,45,65,Completed
+T01022,D027,2026-12-27,Feature Development,Medium,120,172,Completed
+T01023,D028,2026-12-27,Testing,Medium,120,105,Completed
+T01024,D029,2026-12-27,Bug Fix,Medium,120,119,Completed
+T01025,D030,2026-12-27,Feature Development,Medium,120,160,Completed
+T01026,D030,2026-12-27,Bug Fix,Medium,120,117,Completed
