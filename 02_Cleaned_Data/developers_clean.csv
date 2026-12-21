@@ -1,0 +1,31 @@
+developer_id,department,experience_level,team
+D001,Backend,Junior,Team-3
+D002,QA,Intermediate,Team-5
+D003,QA,Junior,Team-6
+D004,Data Science,Senior,Team-3
+D005,Data Science,Intermediate,Team-6
+D006,DevOps,Senior,Team-2
+D007,Backend,Intermediate,Team-2
+D008,QA,Senior,Team-5
+D009,Frontend,Senior,Team-4
+D010,Backend,Senior,Team-1
+D011,Data Science,Junior,Team-5
+D012,DevOps,Intermediate,Team-2
+D013,QA,Junior,Team-5
+D014,QA,Junior,Team-1
+D015,QA,Intermediate,Team-5
+D016,QA,Intermediate,Team-5
+D017,Data Science,Senior,Team-5
+D018,Backend,Junior,Team-4
+D019,DevOps,Intermediate,Team-3
+D020,Data Science,Intermediate,Team-5
+D021,Data Science,Junior,Team-2
+D022,Frontend,Junior,Team-5
+D023,Backend,Intermediate,Team-4
+D024,DevOps,Junior,Team-3
+D025,QA,Intermediate,Team-4
+D026,QA,Intermediate,Team-4
+D027,Data Science,Senior,Team-1
+D028,DevOps,Intermediate,Team-1
+D029,Data Science,Junior,Team-2
+D030,Data Science,Senior,Team-1
