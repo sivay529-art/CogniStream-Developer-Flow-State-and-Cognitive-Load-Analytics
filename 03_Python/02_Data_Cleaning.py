@@ -48,6 +48,23 @@ for file in files:
     # Remove duplicate rows
     df = df.drop_duplicates()
 
+    # Convert date and time columns
+if file == "work_sessions.csv":
+
+    df["session_date"] = pd.to_datetime(
+        df["session_date"], errors="coerce"
+    )
+
+    df["start_time"] = pd.to_datetime(
+        df["start_time"], format="%H:%M", errors="coerce"
+    ).dt.time
+
+    df["end_time"] = pd.to_datetime(
+        df["end_time"], format="%H:%M", errors="coerce"
+    ).dt.time
+
+    print("Date and time conversion completed!")
+
     # Save cleaned dataset
     output_file = output_folder / file.replace(".csv", "_clean.csv")
 
@@ -60,3 +77,23 @@ for file in files:
 print("\n================================")
 print("ALL DATASETS PROCESSED SUCCESSFULLY!")
 print("================================")
+
+# Remove duplicate rows
+df = df.drop_duplicates()
+
+# Convert date and time columns
+if file == "work_sessions.csv":
+
+    df["session_date"] = pd.to_datetime(
+        df["session_date"], errors="coerce"
+    )
+
+    df["start_time"] = pd.to_datetime(
+        df["start_time"], format="%H:%M", errors="coerce"
+    ).dt.time
+
+    df["end_time"] = pd.to_datetime(
+        df["end_time"], format="%H:%M", errors="coerce"
+    ).dt.time
+
+    print("Date and time conversion completed!")
